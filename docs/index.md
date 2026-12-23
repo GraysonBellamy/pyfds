@@ -1,3 +1,7 @@
+---
+seo_title: "pyfds: Python Interface for Fire Dynamics Simulator (FDS)"
+---
+
 # PyFDS - Python Interface to Fire Dynamics Simulator
 
 <div align="center">

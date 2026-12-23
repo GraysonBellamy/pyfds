@@ -153,6 +153,7 @@ nav = [
 # Theme
 # ----------------------------------------------------------------------------
 [project.theme]
+custom_dir = "overrides"
 name = "material"
 language = "en"
 features = [
