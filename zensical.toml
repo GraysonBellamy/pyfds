@@ -302,8 +302,3 @@ name = "graysonbellamy.dev"
 icon = "fontawesome/brands/github"
 link = "https://github.com/GraysonBellamy/pyfds"
 name = "PyFDS on GitHub"
-
-[[project.extra.social]]
-icon = "fontawesome/brands/python"
-link = "https://pypi.org/project/pyfds/"
-name = "PyFDS on PyPI"

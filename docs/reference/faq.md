@@ -25,12 +25,14 @@ Yes, PyFDS is open source under the MIT license.
 
 ### How do I install PyFDS?
 
+PyFDS is not on PyPI yet. The `pyfds` package there is an unrelated project, so install from GitHub:
+
 ```bash
 # Using uv (recommended)
-uv add pyfds
+uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
 
 # Using pip
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 See the [Installation Guide](../getting-started/installation.md) for details.
@@ -42,7 +44,7 @@ Try using a fresh virtual environment:
 ```bash
 python -m venv fresh-env
 source fresh-env/bin/activate  # or fresh-env\Scripts\activate on Windows
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ## Usage

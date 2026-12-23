@@ -1,5 +1,7 @@
 # PyFDS - Python Interface to FDS
 
+**Documentation:** <https://pyfds.graysonbellamy.dev/>
+
 [![Python Version](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -28,16 +30,18 @@ PyFDS transforms the traditional FDS workflow by providing a Pythonic API for:
 
 ## Installation
 
+PyFDS is not on PyPI yet. The `pyfds` package there is an unrelated project, so install from GitHub (this needs [Git](https://git-scm.com/)).
+
 ### Using uv (recommended)
 
 ```bash
-uv add pyfds
+uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### Using pip
 
 ```bash
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### Development Installation

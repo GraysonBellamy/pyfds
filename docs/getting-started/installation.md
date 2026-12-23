@@ -36,6 +36,11 @@ To install FDS:
 
 ## Installation Methods
 
+!!! warning "Install from GitHub, not PyPI"
+    PyFDS is not on PyPI yet. The `pyfds` package there is an unrelated project, so
+    `pip install pyfds` installs the wrong software. The commands below install PyFDS
+    from GitHub and need [Git](https://git-scm.com/).
+
 ### Method 1: Using `uv` (Recommended)
 
 [`uv`](https://github.com/astral-sh/uv) is a fast Python package manager. This is the recommended installation method.
@@ -53,7 +58,7 @@ To install FDS:
 === "Install PyFDS"
 
     ```bash
-    uv add pyfds
+    uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 === "Create New Project"
@@ -63,7 +68,7 @@ To install FDS:
     mkdir my-fds-project
     cd my-fds-project
     uv init
-    uv add pyfds
+    uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
 
     # Run Python with PyFDS
     uv run python your_script.py
@@ -74,13 +79,13 @@ To install FDS:
 Standard installation using pip:
 
 ```bash
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
-For a specific version:
+For a specific commit:
 
 ```bash
-pip install pyfds==0.1.0
+pip install "git+https://github.com/GraysonBellamy/pyfds.git@<commit>"
 ```
 
 ### Method 3: From Source (Development)
@@ -203,7 +208,7 @@ source .venv/bin/activate
 .venv\Scripts\activate
 
 # Install PyFDS
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### Using `conda`
@@ -214,7 +219,7 @@ conda create -n pyfds python=3.11
 conda activate pyfds
 
 # Install PyFDS
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### Using `uv` (Automatic)
@@ -223,7 +228,7 @@ pip install pyfds
 
 ```bash
 # uv creates and manages .venv automatically
-uv add pyfds
+uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
 uv run python your_script.py
 ```
 
@@ -241,7 +246,7 @@ sudo apt update
 python3 --version  # Verify Python 3.11+
 
 # Install PyFDS
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### macOS
@@ -251,7 +256,7 @@ pip install pyfds
 python3 --version
 
 # Install PyFDS
-pip3 install pyfds
+pip3 install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 !!! note "macOS Note"
@@ -264,7 +269,7 @@ pip3 install pyfds
 python --version
 
 # Install PyFDS
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 !!! warning "Windows Path"
@@ -279,19 +284,19 @@ To upgrade to the latest version:
 === "Using uv"
 
     ```bash
-    uv add --upgrade pyfds
+    uv sync --upgrade-package pyfds
     ```
 
 === "Using pip"
 
     ```bash
-    pip install --upgrade pyfds
+    pip install --force-reinstall "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
-To upgrade to a specific version:
+To switch to a specific commit:
 
 ```bash
-pip install --upgrade pyfds==0.2.0
+pip install --force-reinstall "git+https://github.com/GraysonBellamy/pyfds.git@<commit>"
 ```
 
 ---
@@ -327,7 +332,7 @@ To remove PyFDS:
     pip list | grep pyfds
 
     # Reinstall if needed
-    pip install pyfds
+    pip install "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 ??? question "Version conflict errors"
@@ -337,7 +342,7 @@ To remove PyFDS:
     ```bash
     python -m venv fresh-env
     source fresh-env/bin/activate  # or fresh-env\Scripts\activate on Windows
-    pip install pyfds
+    pip install "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 ??? question "Permission errors on Linux/macOS"
@@ -345,7 +350,7 @@ To remove PyFDS:
     **Solution**: Don't use `sudo` with pip. Use virtual environments or `--user` flag.
 
     ```bash
-    pip install --user pyfds
+    pip install --user "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 ??? question "SSL certificate errors"
@@ -354,7 +359,7 @@ To remove PyFDS:
 
     ```bash
     pip install --upgrade pip
-    pip install pyfds
+    pip install "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 ### Getting Help
