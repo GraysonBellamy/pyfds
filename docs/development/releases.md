@@ -137,6 +137,10 @@ ls -lh dist/
 
 ### 6. Publish to PyPI
 
+!!! warning "Not possible yet"
+    The name `pyfds` on PyPI belongs to an unrelated project. PyFDS needs a different
+    package name before these steps can be used.
+
 **Test PyPI (optional)**
 
 ```bash

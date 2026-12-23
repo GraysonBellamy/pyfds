@@ -14,10 +14,10 @@ Solutions to common problems with PyFDS.
 pip list | grep pyfds
 
 # Install if missing
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 
 # Or with uv
-uv add pyfds
+uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ### Version conflicts
@@ -28,7 +28,7 @@ uv add pyfds
 ```bash
 python -m venv clean-env
 source clean-env/bin/activate
-pip install pyfds
+pip install "git+https://github.com/GraysonBellamy/pyfds.git"
 ```
 
 ## Simulation Creation

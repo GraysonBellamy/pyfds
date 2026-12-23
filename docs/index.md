@@ -149,16 +149,18 @@ Create a complete room fire simulation in just a few lines:
 
 ## :package: Installation
 
+PyFDS is not on PyPI yet. The `pyfds` package there is an unrelated project, so install from GitHub.
+
 === "Using uv (Recommended)"
 
     ```bash
-    uv add pyfds
+    uv add "pyfds @ git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 === "Using pip"
 
     ```bash
-    pip install pyfds
+    pip install "git+https://github.com/GraysonBellamy/pyfds.git"
     ```
 
 === "From Source"
